@@ -15,7 +15,7 @@ repository = "https://github.com/conor-sometimes/hitomi"
 # (`=x.y.z`), Cargo.lock committed, so the whole tree is deterministic; cargo-deny gates it
 # (`just deny`, which also checks fuzz/Cargo.toml) and Dependabot proposes bumps as PRs.
 [workspace.dependencies]
-serde = { version = "=1.0.229", default-features = false, features = ["std", "derive"] }
+serde = { version = "=1.0.230", default-features = false, features = ["std", "derive"] }
 serde_json = { version = "=1.0.154", default-features = false, features = ["std"] }
 # `pulley` routes rule evaluation through the wasmtime interpreter (no JIT, no W^X page), which is
 # what lets the sensor run under MemoryDenyWriteExecute=yes (design 2.2). default features stay on
