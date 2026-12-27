@@ -26,4 +26,4 @@ anyhow = "=1.0.104"
 # The fanotify daemon's only new dependency: three syscalls and a struct of Linux uapi (design 8.1).
 # Already in yara-x's tree, so it adds no new audit surface. Used on Linux targets only (the daemon
 # is cfg(target_os = "linux")).
-libc = "=0.2.191"
+libc = "=0.2.192"
